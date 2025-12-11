@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mega Force - sedes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/sedes.css">
+  <link rel="icon" type="image/png" href="image/favicon-16x16.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Slab&family=Roboto:ital,wght@0,200;1,200&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+  <nav id="navbar" class="transparent">
+    <div class="nav-container">
+      <a href="index.html"><img src="image/logo.png" alt="Logo Mega Force" class="logo"></a>
+      <button id="abrir" class="abrir-menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav" id="nav">
+        <button id="cerrar" class="cerrar-menu"><i class="fa-solid fa-xmark"></i></button>
+        <ul class="nav-links">
+          <li><a href="nosotros.html">gestion de usuarios</a></li>
+          <li><a href="sedes.html">gestion de citas</a></li>
+          <li><a href="conct.html">reportar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="header-img">
+    <img src="image/exercise-7291775_1280.jpg" alt="Gimnasio Mega Force">
+    <div class="header-content">
+      <h1>gestion de citas</h1>
+    </div>
+  </header>
+
+  <h2 style="text-align:center; margin-top: 50px; font-size: 2rem; color:#1F67BD;"></h2>
+<div id="map" style="height: 500px; width: 90%; margin: 30px auto; border-radius: 15px;"></div>
+
+<section id="sedes">
+  <div class="sede-container">
+
+    <h2 class="sede-title">Entrenadores</h2>
+
+    <a href="entrenador1.html" class="sede">
+      <img src="image/entrenadora 1.avif" alt="Entrenadores">
+      <div class="sede-info">
+        <h3>Daniela Torres</h3>
+        <p><i class="fa-solid fa-dumbbell"></i> Profesionales certificados</p>
+        <p><i class="fa-solid fa-users"></i> Atención personalizada</p>
+      </div>
+    </a>
+
+    <a href="entrenador2.html" class="sede">
+      <img src="image/entrenadora 2.avif" alt="Entrenadores">
+      <div class="sede-info">
+        <h3>Juan Pérez</h3>
+        <p><i class="fa-solid fa-dumbbell"></i> Profesionales certificados</p>
+        <p><i class="fa-solid fa-users"></i> Atención personalizada</p>
+      </div>
+    </a>
+
+    <a href="entrenador3.html" class="sede">
+      <img src="image/entrenadora 3.jpg" alt="Entrenadores">
+      <div class="sede-info">
+        <h3>CLuis Gómez</h3>
+        <p><i class="fa-solid fa-dumbbell"></i> Profesionales certificados</p>
+        <p><i class="fa-solid fa-users"></i> Atención personalizada</p>
+      </div>
+    </a>
+
+    <a href="entrenador4.html" class="sede">
+      <img src="image/entrenadora 4.webp" alt="Entrenadores">
+      <div class="sede-info">
+        <h3>Carlos Ramírez</h3>
+        <p><i class="fa-solid fa-dumbbell"></i> Profesionales certificados</p>
+        <p><i class="fa-solid fa-users"></i> Atención personalizada</p>
+      </div>
+    </a>
+
+    <h2 class="sede-title">Locales</h2>
+
+    <a href="lasflores.html" class="sede">
+      <img src="image/las flores.jpg" alt="Las Flores">
+      <div class="sede-info">
+        <h3>Las Flores</h3>
+        <p><i class="fa-solid fa-location-dot"></i> Av. Las Flores de Primavera 1238, San Juan de Lurigancho</p>
+        <p><i class="fa-solid fa-phone"></i> 960514216</p>
+      </div>
+    </a>
+
+    <a href="santarosa.html" class="sede">
+      <img src="image/santa rosa.jpg" alt="Santa Rosa">
+      <div class="sede-info">
+        <h3>Santa Rosa</h3>
+        <p><i class="fa-solid fa-location-dot"></i> Av. Fernando Wiesse, Cercado de Lima</p>
+        <p><i class="fa-solid fa-phone"></i> 3128934</p>
+      </div>
+    </a>
+
+    <a href="mariscalcaceres.html" class="sede">
+      <img src="image/mariscal ceres.jpg" alt="Mariscal Cáceres">
+      <div class="sede-info">
+        <h3>Mariscal Cáceres</h3>
+        <p><i class="fa-solid fa-location-dot"></i> Ca. Mz E 344, San Juan de Lurigancho</p>
+        <p><i class="fa-solid fa-phone"></i> 960969911</p>
+      </div>
+    </a>
+
+    <a href="losolivos.html" class="sede">
+      <img src="image/los olivos.jpg" alt="Los Olivos">
+      <div class="sede-info">
+        <h3>Los Olivos</h3>
+        <p><i class="fa-solid fa-location-dot"></i> Av. Naranjal 1542, Los Olivos</p>
+        <p><i class="fa-solid fa-phone"></i> 4963179</p>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-header">
+        <img src="image/logo.png" alt="Logo Mega Force" class="logo-footer">
+        <div class="footer-social">
+          <a href="https://www.instagram.com/gymmegaforceoficial/"><img src="image/instagram.png" alt="Instagram"></a>
+          <a href="https://www.facebook.com/megaforce.hacienda/"><img src="image/facebook.png" alt="Facebook"></a>
+          <a href="https://www.youtube.com/@megaforceate"><img src="image/youtube.png" alt="YouTube"></a>
+          <a href="https://www.tiktok.com/@gymmegaforce"><img src="image/tiktok.png" alt="TikTok"></a>
+        </div>
+      </div>
+      <div class="footer-content">
+        <hr class="footer-divider">
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>ACERCA DE</h4>
+            <a href="sedes.html">gestion de citas</a>
+            <a href="nosotros.html">gestion de usuarios</a>
+          </div>
+          <div class="footer-col">
+            <h4>MEGA FORCE</h4>
+            
+            <a href="conct.html">Reporte</a>
+          </div>
+        </div>
+        <hr class="footer-divider">
+      </div>
+    </div>
+    <p class="footer-bottom">MEGA FORCE © 2023 Todos los derechos reservados.
+  </footer>
+
+  <script src="js/index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte - Mega Force</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="image/favicon-16x16.png">
+    
+    <!-- Vinculación al archivo CSS externo -->
+    <link rel="stylesheet" href="css/conct.css">
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Slab&family=Roboto:ital,wght@0,200;1,200&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+        <svg height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="40" fill="white" font-family="Fjalla One" font-size="40" font-weight="bold">MEGA FORCE</text>
+        </svg>
+    </a>
+    
+    <button id="abrir" class="abrir-menu"><i class="fa-solid fa-bars"></i></button>
+    
+    <div class="nav" id="nav">
+      <button id="cerrar" class="cerrar-menu"><i class="fa-solid fa-xmark"></i></button>
+      <ul class="nav-links">
+          <li><a href="nosotros.html">Gestion de usuarios</a></li>
+          
+          <li><a href="sedes.html">Gestion de citas</a></li>
+        <li><a href="reporte.html">Reportar</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header class="header-img">
+    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop" alt="Gimnasio Mega Force">
+    <div class="header-content">
+      <h1>CENTRO DE REPORTES</h1>
+    </div>
+</header>
+
+<!-- Contenido Principal -->
+<section class="section-div">
+    <section class="contact-section">
+      <p class="contact-description">
+        Utilice este formulario para informar sobre incidencias en las instalaciones, problemas con su membresía, sugerencias de mejora o feedback general. Su reporte será asignado al área correspondiente.
+      </p>
+        <h2 class="contact-title">Formulario de Registro</h2>
+    </section>
+
+    <section class="form-section">
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Reporte enviado correctamente. Su número de ticket es #MF-' + Math.floor(Math.random() * 10000));">
+        
+        <div class="form-group">
+            <input type="text" name="nombre" placeholder="Nombre completo" required />
+        </div>
+
+        <div class="form-group">
+            <input type="text" name="dni" placeholder="DNI / Documento de Identidad" pattern="\d{8}" title="Ingrese un DNI válido de 8 dígitos" required />
+        </div>
+
+        <div class="form-group">
+            <select name="sede" required>
+                <option value="" disabled selected>Seleccione la Sede Afectada</option>
+                <option>Las Flores</option>
+                <option>La Hacienda</option>
+                <option>Santa Rosa</option>
+                <option>Mariscal Cáceres</option>
+                <option>Los Olivos</option>
+                <option>Ventanilla</option>
+                <option>Ventanilla VEA</option>
+                <option>Ate</option>
+                <option>Mariscal Cáceres 2</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <select name="tipo_reporte" required>
+                <option value="" disabled selected>Tipo de Reporte</option>
+                <option value="mantenimiento">Mantenimiento (Máquinas/Infraestructura)</option>
+                <option value="pagos">Pagos / Membresía</option>
+                <option value="limpieza">Limpieza</option>
+                <option value="staff">Atención del Personal</option>
+                <option value="sugerencia">Sugerencia / Mejora</option>
+                <option value="otro">Otro</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <textarea name="detalle" placeholder="Describa detalladamente la incidencia o solicitud..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Generar Reporte</button>
+      </form>
+    </section>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-header">
+      <div class="logo-footer-container">
+          <span style="font-family:'Fjalla One'; font-size: 24px;">MEGA FORCE</span>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-content">
+      <hr class="footer-divider">
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>ACERCA DE</h4>
+            <a href="sedes.html">gestion de citas</a>
+            <a href="nosotros.html">gestion de usuarios</a>
+          </div>
+          <div class="footer-col">
+            <h4>MEGA FORCE</h4>
+            
+          <a href="conct.html">Reporte</a>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+    </div>
+  </div>
+
+  <p class="footer-bottom">MEGA FORCE © 2024 Todos los derechos reservados.<br>Desarrollado por equipo Mega Force</p>
+</footer>
+
+<!-- Scripts (Menu Móvil y Scroll Navbar) -->
+<script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+            navbar.classList.remove('transparent');
+        } else {
+            navbar.classList.add('transparent');
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    const nav = document.getElementById('nav');
+    const abrir = document.getElementById('abrir');
+    const cerrar = document.getElementById('cerrar');
+
+    abrir.addEventListener('click', () => {
+        nav.classList.add('visible');
+    });
+
+    cerrar.addEventListener('click', () => {
+        nav.classList.remove('visible');
+    });
+</script>
+
+</body>
+</html>>

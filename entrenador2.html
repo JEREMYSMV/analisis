@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedes - las flores</title>
+    <link rel="stylesheet" href="css/locales.css">
+    <link rel="icon" type="image/png" href="image/favicon-16x16.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Slab&family=Roboto:ital,wght@0,200;1,200&display=swap" rel="stylesheet">
+<style>
+ .sede-image img {
+    width: 350px;      /* Ajusta el tamaño que quieras */
+    height: auto;      /* Mantiene proporción */
+    border-radius: 10px;
+    object-fit: cover; /* Mantiene la calidad del recorte */
+}
+.registro-btn:nth-child(3) {
+    margin-top: 20px;   /* separación vertical */
+}
+.plan-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;       /* separa los cuadros */
+    flex-wrap: wrap; /* para que no se rompa en pantallas chicas */
+}
+</style>
+</head>
+<body>
+<nav id="navbar" class="transparent">
+  <div class="nav-container">
+    <a href="index.html"><img src="image/logo.png" alt="Logo Mega Force" class="logo"></a>
+    <button id="abrir" class="abrir-menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav" id="nav">
+      <button id="cerrar" class="cerrar-menu"><i class="fa-solid fa-xmark"></i></button>
+      <ul class="nav-links">
+          <li><a href="nosotros.html">Gestion de usuarios</a></li>
+          <li><a href="sedes.html">Gestion de citas</a></li>
+          <li><a href="conct.html">Reportar</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <header class="header-img">
+    <img src="image/gimnasio-con-equipo-de-ciclismo-indoor.jpg" alt="Gimnasio Mega Force">
+    <div class="header-content">
+      <h1>Entrenador - Juan Pérez</h1>
+    </div>
+  </header>
+  <script src="js/index.js"></script>
+
+
+  
+
+
+<section class="sede-basadre">
+  <div class="sede-content">
+    <div class="sede-image">
+      <img src="/image/entrenadora 2.avif" alt="Preventa Basadre">
+    </div>
+
+    <div class="sede-info">
+
+      <p><i class="fa-solid fa-dumbbell orange-icon"></i> Especialidad: Acondicionamiento General</p>
+      <p><i class="fa-solid fa-user-check green-icon"></i> Experiencia: 3 años</p>
+      <p><i class="fa-solid fa-medal orange-icon"></i> Certificaciones: ISSA Trainer</p>
+
+      <p class="sede-description">
+        Juan se especializa en programas de fuerza y tonificación. Maneja rutinas progresivas y una metodología clara para asegurar resultados reales en poco tiempo.
+      </p>
+
+      <h4 class="horario-titulo">HORARIOS</h4>
+      <div class="horarios">
+        <div>
+          <p><i class="fa-regular fa-calendar orange-icon"></i> Lunes a Viernes</p>
+          <p><i class="fa-regular fa-clock orange-icon"></i> 06:00am a 10:30pm</p>
+        </div>
+        <div>
+          <p><i class="fa-regular fa-calendar orange-icon"></i> Sábados</p>
+          <p><i class="fa-regular fa-clock orange-icon"></i> 09:00am - 01:00pm</p>
+        </div>
+      </div>
+
+      <!-- AQUÍ VAN LOS PLANES DEBAJO DE LOS HORARIOS -->
+      <div class="planes-section">
+        <div class="planes-container">
+          <div class="plan-card plan1">
+        2 sesiones por semana
+        </div>
+          <div class="plan-card plan2">3 sesiones por semana</div>
+          <div class="plan-card plan3">Entrenamiento personalizado + seguimiento semanal </div>
+        </div>
+
+        <div class="registro-btn-container">
+          <button class="registro-btn">Regístra</button>
+          <button class="registro-btn">Cancelar Suscripción</button>
+          <button class="registro-btn">Consultar Entrenamientos</button>
+        </div>
+      </div>
+
+    </div> 
+  </div> 
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-header">
+      <img src="image/logo.png" alt="Logo Mega Force" class="logo-footer">
+      <div class="footer-social">
+        <a href="https://www.instagram.com/gymmegaforceoficial/"><img src="image/instagram.png" alt="Instagram"></a>
+        <a href="https://www.facebook.com/megaforce.hacienda/"><img src="image/facebook.png" alt="Facebook"></a>
+        <a href="https://www.youtube.com/@megaforceate"><img src="image/youtube.png" alt="YouTube"></a>
+        <a href="https://www.tiktok.com/@gymmegaforce"><img src="image/tiktok.png" alt="TikTok"></a>
+      </div>
+    </div>
+
+    <div class="footer-content">
+      <hr class="footer-divider">
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>ACERCA DE</h4>
+            <a href="sedes.html">gestion de citas</a>
+            <a href="nosotros.html">gestion de usuarios</a>
+          </div>
+          <div class="footer-col">
+            <h4>MEGA FORCE</h4>
+            <a href="conct.html">Reporte</a>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+    </div>
+  </div>
+
+  <p class="footer-bottom">MEGA FORCE © 2023 Todos los derechos reservados.
+</footer>
+
+
+
+<script src= "js/index.js" ></script>
+</body>
+</html>
